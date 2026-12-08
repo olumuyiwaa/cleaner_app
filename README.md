@@ -40,12 +40,12 @@ CI (`.github/workflows/ci.yml`) generates the platform folders, then runs
 ## Run
 
 ```bash
-flutter run --dart-define=API_BASE_URL=https://todcleaning.onrender.com/api/v1
+flutter run --dart-define=API_BASE_URL=https://todcleaningservice-nti4o.ondigitalocean.app/api/v1
 ```
 
 | Define | Default | Purpose |
 | --- | --- | --- |
-| `API_BASE_URL` | `https://todcleaning.onrender.com/api/v1` | Backend URL including `/api/v1` for the deployed API. Override for local development if needed. |
+| `API_BASE_URL` | `https://todcleaningservice-nti4o.ondigitalocean.app/api/v1` | Backend URL including `/api/v1` for the deployed API. Override for local development if needed. |
 | `STRIPE_RETURN_URL` | web portal profile page | https page Stripe returns to after payout onboarding. |
 
 ## Push notifications (optional)
