@@ -26,6 +26,11 @@ flutter analyze
 flutter test
 ```
 
+App ID: `nl.todcleaning.cleanerapp`, the same on Android (`applicationId`) and iOS (bundle
+identifier), so one Firebase project and the store listings use a single ID. (Apple does not allow
+underscores in a bundle ID.) The Android code package stays `nl.todcleaning.cleaner_app`; only the
+installed app's ID changed.
+
 Needs Flutter 3.27 or newer. Then, once, for the icon and launch screen
 (the source image is `assets/images/logo_mark.png`; swap in a 1024x1024 version for sharper icons):
 
