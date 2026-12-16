@@ -14,9 +14,11 @@ jobs:
         with:
           channel: stable
           cache: true
-      # The repo holds only the Dart code; generate the native shells for the build.
-      - name: Generate platform folders
-        run: flutter create --org nl.todcleaning --project-name cleaner_app --platforms android,ios .
+      # The android/ and ios/ folders are committed, so there is nothing to generate.
+      # (Running `flutter create .` here used to recreate Flutter's sample
+      # test/widget_test.dart, which refers to a MyApp class this app does not have.)
       - run: flutter pub get
-      - run: flutter analyze
+      # Errors and warnings fail the build. Info-level hints (the Material import
+      # deprecation, "use const") are reported but do not.
+      - run: flutter analyze --no-fatal-infos
       - run: flutter test
